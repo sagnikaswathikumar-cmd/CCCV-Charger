@@ -137,8 +137,3 @@ All values were chosen from the simulations except where noted. The exact parts 
 - simulation/: LTspice files (04_precharge.asc is the main charger; 05_tests.asc adds the input diode; 05b_tolerance.asc is the tolerance sweep; 06_loopgain.asc is the stability test)
 - analysis/: tol_mc.py (Python tolerance analysis)
 - docs/: images and FROZEN_VALUES.txt (the final component values and why they were chosen)
-
-# Lisence
-**Python code** (`analysis/`): MIT Licence. See `LICENSE`.
-
-**Hardware design files** (KiCad schematic and PCB, LTspice files): CERN Open Hardware Licence Version 2, Permissive (CERN-OHL-P-2.0). See `LICENSE-HARDWARE`.
